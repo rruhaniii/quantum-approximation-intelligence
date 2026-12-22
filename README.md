@@ -29,4 +29,6 @@ Python, NumPy, SciPy, SymPy, Pandas, Scikit-learn, XGBoost and SHAP.
 
 ## Project Status
 
-Currently in the initial development and setup stage.
+The initial scientific implementation is complete, including the FDM reference solution, first-order perturbation theory, and the variational method.
+
+The project is currently progressing towards dataset expansion and machine learning model development.
